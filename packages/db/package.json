@@ -1,0 +1,25 @@
+{
+  "name": "@cloudflare-saas/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema.ts"
+  },
+  "scripts": {
+    "generate": "drizzle-kit generate",
+    "migrate:local": "wrangler d1 migrations apply cloudflare-saas-db --local -c ../../apps/web/wrangler.jsonc",
+    "migrate:remote": "wrangler d1 migrations apply cloudflare-saas-db --remote -c ../../apps/web/wrangler.jsonc",
+    "studio": "drizzle-kit studio",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.44.2"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.1",
+    "typescript": "^5.8.3",
+    "wrangler": "^4.19.1"
+  }
+}

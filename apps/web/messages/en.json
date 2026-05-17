@@ -1,0 +1,165 @@
+{
+  "metadata": {
+    "title": "Cloudflare SaaS",
+    "description": "Open-source full-stack SaaS framework on Cloudflare with Clerk, Stripe, and OpenRouter."
+  },
+  "common": {
+    "brand": "Cloudflare SaaS",
+    "blog": "Blog",
+    "pricing": "Pricing",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "dashboard": "Dashboard",
+    "github": "GitHub",
+    "language": "Language",
+    "english": "English",
+    "chinese": "中文"
+  },
+  "demo": {
+    "banner": "Demo mode: Add real Clerk keys in apps/web/.env.local to enable sign-in and dashboard.",
+    "signInTitle": "Demo mode",
+    "signInBody": "Configure Clerk keys in apps/web/.env.local to enable authentication. You can still browse the marketing site, blog, and legal pages.",
+    "signUpBody": "Configure Clerk keys to create an account.",
+    "backHome": "Back to home"
+  },
+  "home": {
+    "badge": "Open source · Full stack · Edge",
+    "titleBefore": "Launch your SaaS on",
+    "titleHighlight": " Cloudflare ",
+    "titleAfter": "fast",
+    "subtitle": "A modern starter with Clerk, Stripe, OpenRouter, and D1 — marketing site, blog, legal pages, and product dashboard included.",
+    "ctaPrimary": "Get started free",
+    "ctaSecondary": "Read the blog",
+    "features": {
+      "clerk": {
+        "title": "Clerk authentication",
+        "description": "Sign-in, sign-up, and user management out of the box for protected routes and APIs."
+      },
+      "openrouter": {
+        "title": "OpenRouter AI",
+        "description": "Access multiple models through a single server-side proxy so API keys never reach the browser."
+      },
+      "stripe": {
+        "title": "Stripe subscriptions",
+        "description": "Checkout sessions and webhooks sync subscription state to D1."
+      },
+      "cloudflare": {
+        "title": "Cloudflare edge",
+        "description": "Deploy the full stack on Workers + D1 within the free tier for MVPs."
+      }
+    },
+    "ctaSectionTitle": "Ready to ship?",
+    "ctaSectionBody": "Deploy to Cloudflare Workers in one command and serve users globally.",
+    "ctaSectionLink": "View pricing →"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Tutorials, updates, and best practices.",
+    "readMore": "Read more →",
+    "back": "← Back to blog",
+    "author": "Author"
+  },
+  "pricing": {
+    "title": "Simple, transparent pricing",
+    "subtitle": "Choose the plan that fits your team. Upgrade anytime.",
+    "recommended": "Recommended",
+    "free": {
+      "name": "Free",
+      "price": "$0",
+      "period": "/mo",
+      "features": ["Basic dashboard", "Limited AI usage", "Community support"],
+      "cta": "Get started free"
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "$9",
+      "period": "/mo",
+      "features": ["Unlimited AI chat", "Priority models", "Stripe subscription management", "Email support"],
+      "cta": "Upgrade to Pro",
+      "ctaSignUp": "Sign up to subscribe"
+    }
+  },
+  "dashboard": {
+    "greeting": "Hello, {name}",
+    "subtitle": "Your product workspace — use AI and manage your subscription here.",
+    "overview": "Overview",
+    "overviewDesc": "Account and usage summary",
+    "ai": "AI assistant",
+    "aiDesc": "Powered by OpenRouter",
+    "billing": "Subscription",
+    "billingDesc": "Upgrade or manage your Stripe plan",
+    "aiTitle": "AI assistant",
+    "aiPlaceholder": "Type a message…",
+    "aiEmpty": "Chat with models via OpenRouter. Send a message to start.",
+    "aiThinking": "Thinking…"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: May 17, 2026",
+    "sections": {
+      "1": {
+        "title": "1. Information we collect",
+        "body": "We may collect account information you provide through Clerk (such as email), usage logs generated when you use the product, and transaction identifiers from Stripe (not full card numbers)."
+      },
+      "2": {
+        "title": "2. How we use information",
+        "body": "To provide and improve the service, process subscriptions, measure AI usage, and comply with legal obligations."
+      },
+      "3": {
+        "title": "3. Third-party services",
+        "body": "This framework integrates Clerk (auth), Stripe (payments), OpenRouter (AI), and Cloudflare (hosting and database). Each provider has its own privacy policy."
+      },
+      "4": {
+        "title": "4. Data storage",
+        "body": "Application data is stored in Cloudflare D1. You may request export or deletion of personal data where applicable law requires."
+      },
+      "5": {
+        "title": "5. Contact",
+        "body": "For privacy questions, contact us through your deployment’s support channel or open an issue in the project repository."
+      }
+    }
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "updated": "Last updated: May 17, 2026",
+    "sections": {
+      "1": {
+        "title": "1. Service description",
+        "body": "Cloudflare SaaS is an open-source framework for you to deploy and operate your own SaaS product. Demo deployments do not guarantee specific business outcomes."
+      },
+      "2": {
+        "title": "2. Accounts and security",
+        "body": "You are responsible for activity under your Clerk account. Do not use the service for illegal purposes or to generate harmful content with AI."
+      },
+      "3": {
+        "title": "3. Payments and refunds",
+        "body": "Subscriptions are processed by Stripe; prices are shown on the pricing page. Refund policies are defined by you as the operator when you deploy this framework."
+      },
+      "4": {
+        "title": "4. Intellectual property",
+        "body": "Framework source code is licensed under the project LICENSE. Content and branding you create on top of the framework belong to you."
+      },
+      "5": {
+        "title": "5. Disclaimer",
+        "body": "The service is provided \"as is\". To the extent permitted by law, we are not liable for indirect damages from use of this framework or third-party APIs."
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© {year} Cloudflare SaaS. Open-source full-stack framework."
+  },
+  "checkout": {
+    "upgrade": "Upgrade to Pro",
+    "redirecting": "Redirecting…"
+  },
+  "subscription": {
+    "active": "Pro active",
+    "inactive": "Free plan"
+  },
+  "pricingNotice": {
+    "stripeMissing": "Stripe keys are not set — add STRIPE_SECRET_KEY and STRIPE_PRICE_ID_PRO to apps/web/.env.local",
+    "clerkMissing": "Clerk keys are not set — sign in and checkout require real Clerk keys"
+  }
+}

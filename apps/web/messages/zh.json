@@ -1,0 +1,165 @@
+{
+  "metadata": {
+    "title": "Cloudflare SaaS",
+    "description": "基于 Cloudflare 的开源全栈 SaaS 框架，集成 Clerk、Stripe 与 OpenRouter。"
+  },
+  "common": {
+    "brand": "Cloudflare SaaS",
+    "blog": "博客",
+    "pricing": "定价",
+    "privacy": "隐私",
+    "terms": "协议",
+    "signIn": "登录",
+    "signUp": "注册",
+    "dashboard": "控制台",
+    "github": "GitHub",
+    "language": "语言",
+    "english": "English",
+    "chinese": "中文"
+  },
+  "demo": {
+    "banner": "演示模式：请在 apps/web/.env.local 配置 Clerk 密钥以启用登录与控制台。",
+    "signInTitle": "演示模式",
+    "signInBody": "在 apps/web/.env.local 配置 Clerk 密钥后即可使用登录。当前可浏览官网、博客与协议页面。",
+    "signUpBody": "配置 Clerk 密钥后即可注册账户。",
+    "backHome": "返回首页"
+  },
+  "home": {
+    "badge": "开源 · 全栈 · 边缘部署",
+    "titleBefore": "在 Cloudflare 上",
+    "titleHighlight": " 快速启动 ",
+    "titleAfter": "你的 SaaS",
+    "subtitle": "集成 Clerk、Stripe、OpenRouter 与 D1 的现代化脚手架，官网、博客、协议页与产品控制台一应俱全。",
+    "ctaPrimary": "免费开始",
+    "ctaSecondary": "阅读博客",
+    "features": {
+      "clerk": {
+        "title": "Clerk 身份认证",
+        "description": "开箱即用的登录、注册与用户管理，保护产品内页与 API。"
+      },
+      "openrouter": {
+        "title": "OpenRouter AI",
+        "description": "统一接入多家大模型，服务端代理调用，密钥不暴露给前端。"
+      },
+      "stripe": {
+        "title": "Stripe 订阅",
+        "description": "Checkout 结账与 Webhook 同步，订阅状态持久化至 D1。"
+      },
+      "cloudflare": {
+        "title": "Cloudflare 边缘",
+        "description": "OpenNext + Workers + D1，在免费额度内部署完整 SaaS。"
+      }
+    },
+    "ctaSectionTitle": "准备好上线了吗？",
+    "ctaSectionBody": "一条命令部署到 Cloudflare Workers，享受全球边缘网络。",
+    "ctaSectionLink": "查看定价 →"
+  },
+  "blog": {
+    "title": "博客",
+    "subtitle": "教程、更新与最佳实践。",
+    "readMore": "阅读全文 →",
+    "back": "← 返回博客",
+    "author": "作者"
+  },
+  "pricing": {
+    "title": "简单透明的定价",
+    "subtitle": "选择适合您团队的套餐，随时升级。",
+    "recommended": "推荐",
+    "free": {
+      "name": "免费版",
+      "price": "¥0",
+      "period": "/月",
+      "features": ["基础控制台", "有限 AI 调用", "社区支持"],
+      "cta": "免费开始"
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "¥49",
+      "period": "/月",
+      "features": ["无限 AI 对话", "优先模型", "Stripe 订阅管理", "邮件支持"],
+      "cta": "升级 Pro",
+      "ctaSignUp": "注册后订阅"
+    }
+  },
+  "dashboard": {
+    "greeting": "你好，{name}",
+    "subtitle": "这是您的产品内页，可在此使用 AI 能力并管理订阅。",
+    "overview": "概览",
+    "overviewDesc": "账户与用量总览",
+    "ai": "AI 助手",
+    "aiDesc": "基于 OpenRouter",
+    "billing": "订阅管理",
+    "billingDesc": "升级或管理 Stripe 套餐",
+    "aiTitle": "AI 助手",
+    "aiPlaceholder": "输入消息…",
+    "aiEmpty": "通过 OpenRouter 调用大模型，输入问题开始对话。",
+    "aiThinking": "思考中…"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "updated": "最后更新：2026 年 5 月 17 日",
+    "sections": {
+      "1": {
+        "title": "1. 信息收集",
+        "body": "我们可能收集您通过 Clerk 注册时提供的账户信息（如邮箱）、使用产品时产生的日志，以及通过 Stripe 完成支付时的交易标识（不含完整卡号）。"
+      },
+      "2": {
+        "title": "2. 信息使用",
+        "body": "用于提供与改进服务、处理订阅、调用 AI 功能时的用量统计，以及遵守法律义务。"
+      },
+      "3": {
+        "title": "3. 第三方服务",
+        "body": "本框架集成 Clerk（身份认证）、Stripe（支付）、OpenRouter（AI）及 Cloudflare（托管与数据库）。各服务有其独立隐私政策。"
+      },
+      "4": {
+        "title": "4. 数据存储",
+        "body": "业务数据存储于 Cloudflare D1。您可根据适用法规请求导出或删除个人数据。"
+      },
+      "5": {
+        "title": "5. 联系我们",
+        "body": "如有隐私相关问题，请通过产品内支持渠道或项目仓库 Issue 与我们联系。"
+      }
+    }
+  },
+  "terms": {
+    "title": "用户协议",
+    "updated": "最后更新：2026 年 5 月 17 日",
+    "sections": {
+      "1": {
+        "title": "1. 服务说明",
+        "body": "Cloudflare SaaS 为开源软件框架，供您自行部署与运营 SaaS 产品。演示部署不构成对特定商业结果的承诺。"
+      },
+      "2": {
+        "title": "2. 账户与安全",
+        "body": "您需对 Clerk 账户下的活动负责。禁止将服务用于违法、滥用 AI 生成有害内容等行为。"
+      },
+      "3": {
+        "title": "3. 付费与退款",
+        "body": "订阅通过 Stripe 处理，价格以定价页为准。退款政策由您作为运营方在部署时自行制定。"
+      },
+      "4": {
+        "title": "4. 知识产权",
+        "body": "框架源码遵循开源许可证。您基于本框架创建的内容与品牌归您所有。"
+      },
+      "5": {
+        "title": "5. 免责声明",
+        "body": "服务按「现状」提供。在法律允许范围内，我们不承担因使用本框架或第三方 API 导致的间接损失。"
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© {year} Cloudflare SaaS。开源全栈框架。"
+  },
+  "checkout": {
+    "upgrade": "升级 Pro",
+    "redirecting": "跳转中…"
+  },
+  "subscription": {
+    "active": "Pro 已订阅",
+    "inactive": "免费版"
+  },
+  "pricingNotice": {
+    "stripeMissing": "未配置 Stripe — 请在 apps/web/.env.local 填写 STRIPE_SECRET_KEY 与 STRIPE_PRICE_ID_PRO",
+    "clerkMissing": "未配置 Clerk — 登录与结账需填写真实 Clerk 密钥"
+  }
+}

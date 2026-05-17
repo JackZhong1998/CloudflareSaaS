@@ -1,0 +1,21 @@
+{
+  "name": "cloudflare-saas",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Open-source SaaS full-stack framework on Cloudflare (Clerk, Stripe, OpenRouter, D1)",
+  "scripts": {
+    "dev": "pnpm --filter @cloudflare-saas/web dev",
+    "build": "pnpm --filter @cloudflare-saas/web build",
+    "deploy": "pnpm --filter @cloudflare-saas/web deploy",
+    "db:generate": "pnpm --filter @cloudflare-saas/db generate",
+    "db:migrate:local": "pnpm --filter @cloudflare-saas/db migrate:local",
+    "db:migrate:remote": "pnpm --filter @cloudflare-saas/db migrate:remote",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "clerk:urls": "node scripts/print-clerk-urls.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.19.0"
+}
